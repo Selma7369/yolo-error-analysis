@@ -455,7 +455,7 @@ with tab_errors:
             else:
                 display_image = error_card
 
-            st.image(display_image, use_container_width=False)
+            st.image(display_image, use_container_width=True)
 
 # ============================================================
 # ONGLET 3 — COMPARAISON ENTRE MODÈLES
