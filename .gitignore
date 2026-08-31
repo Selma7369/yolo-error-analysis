@@ -6,8 +6,11 @@ __pycache__/
 
 data/
 results/
+outputs/
 
 *.pt
+weights/
+
 *.onnx
 
 .env
